@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Muse & Mane Hairbar: Luxury hair services for men and women. Book your transformation today."
+    />
+    <title>Muse & Mane Hairbar</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="menu-toggle">&#9776;</div>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Muse & Mane Hairbar</h1>
+        <p>Elevate your style with luxury hair services for everyone.</p>
+        <button
+          onclick="document.querySelector('#contact').scrollIntoView({behavior: 'smooth'})"
+        >
+          Book Now
+        </button>
+      </div>
+    </section>
+
+    <section id="about" class="fade-in">
+      <h2>About Us</h2>
+      <p>
+        At Muse & Mane Hairbar, we blend inspiration and craftsmanship to create
+        hairstyles that empower. Catering to both men and women, our salon is a
+        haven of luxury and creativity.
+      </p>
+      <img
+        src="https://media.istockphoto.com/id/1423513079/photo/luxury-hairdressing-and-beauty-salon-interior-with-chairs-mirrors-and-spotlights.jpg?s=612x612&w=0&k=20&c=T2cw6HblRzWPOlxPHsMcV9KRV8aLGOaLojvLe3Yoi_A="
+        alt="Salon Interior"
+      />
+      <div class="team">
+        <h3>Our Team</h3>
+        <p>Meet our passionate stylists dedicated to your transformation.</p>
+        <img src="Team.jpeg" alt="Salon Team" />
+      </div>
+    </section>
+
+    <section id="services" class="fade-in">
+      <h2>Services</h2>
+      <div class="services-grid">
+        <div class="service">
+          <img src="S1.jpeg" alt="Men's Haircut" />
+          <h3>Men's Services</h3>
+          <ul>
+            <li>Classic Cut - R300</li>
+            <li>Beard Trim - R350</li>
+            <li>Style & Finish - R400</li>
+          </ul>
+        </div>
+        <div class="service">
+          <img src="S2.jpeg" alt="Women's Hairstyle" />
+          <h3>Women's Services</h3>
+          <ul>
+            <li>Layered Cut - R300</li>
+            <li>Blowout - R350</li>
+            <li>Highlights - R1050</li>
+          </ul>
+        </div>
+        <div class="service">
+          <img src="S3.jpeg" alt="Unisex Treatment" />
+          <h3>Unisex Services</h3>
+          <ul>
+            <li>Hair Color - R780</li>
+            <li>Deep Conditioning - R900</li>
+            <li>Scalp Treatment - R600</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="fade-in">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="G1.jpeg" alt="Gallery 1" onclick="openLightbox(this.src)" />
+        <img src="G2.jpeg" alt="Gallery 2" onclick="openLightbox(this.src)" />
+        <img src="G3.jpeg" alt="Gallery 3" onclick="openLightbox(this.src)" />
+        <img src="G4.jpeg" alt="Gallery 4" onclick="openLightbox(this.src)" />
+      </div>
+    </section>
+
+    <section id="contact" class="fade-in">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.241264518366!2d-73.987843684589!3d40.758676979326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c56007d3%3A0x4a9d0af8f81ae4b2!2sTimes+Square%2C+New+York%2C+NY!5e0!3m2!1sen!2sus!4v1565284026765"
+          width="100%"
+          height="100%"
+          frameborder="0"
+          style="border: 0"
+          allowfullscreen=""
+          aria-hidden="false"
+          tabindex="0"
+        ></iframe>
+      </div>
+    </section>
+
+    <footer>
+      <p>Muse & Mane Hairbar</p>
+      <p>
+        Broadacres Shopping Centre, Shop H3, JHB | Admin@musemane.co.za | +27 79
+        615 2160
+      </p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook">&#xf09a;</a>
+        <a href="#" aria-label="Instagram">&#xf16d;</a>
+        <a href="#" aria-label="Twitter">&#xf099;</a>
+      </div>
+      <p>&copy; 2025 Muse & Mane Hairbar. All rights reserved.</p>
+      <p>Designed by Shumani Monyai</p>
+    </footer>
+
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+      <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+      <img id="lightbox-img" src="" alt="Enlarged Image" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
